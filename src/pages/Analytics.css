@@ -1,0 +1,76 @@
+/* ---------- Analytics Page ---------- */
+.analytics-page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 16px;
+}
+
+.kpi-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 20px;
+    animation: fadeIn .4s ease both;
+}
+
+.kpi-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.kpi-data {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.kpi-value {
+    font-size: 1.375rem;
+    font-weight: 700;
+    color: white;
+}
+
+.kpi-label {
+    font-size: .75rem;
+    color: var(--gray-400);
+}
+
+.kpi-trend {
+    font-size: .75rem;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: var(--radius-full);
+}
+
+.kpi-trend.trend-up {
+    background: rgba(34, 197, 94, .12);
+    color: var(--success-400);
+}
+
+.kpi-trend.trend-down {
+    background: rgba(239, 68, 68, .12);
+    color: var(--danger-400);
+}
+
+.analytics-charts-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+@media (max-width: 1024px) {
+    .analytics-charts-row {
+        grid-template-columns: 1fr;
+    }
+}

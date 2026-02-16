@@ -1,0 +1,131 @@
+/* ---------- Create Case Page ---------- */
+.create-case-page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.cc-container {
+    max-width: 800px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.cc-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.cc-header-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: var(--radius-lg);
+    background: linear-gradient(135deg, var(--primary-600), var(--accent-500));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    flex-shrink: 0;
+}
+
+.cc-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+    letter-spacing: -.02em;
+}
+
+.cc-subtitle {
+    font-size: .875rem;
+    color: var(--gray-400);
+}
+
+/* Form */
+.cc-form {
+    background: var(--gray-850);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-lg);
+    padding: 32px;
+}
+
+.cc-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.cc-full {
+    grid-column: 1 / -1;
+}
+
+/* Priority Selector */
+.priority-selector {
+    display: flex;
+    gap: 8px;
+}
+
+.priority-option {
+    flex: 1;
+    padding: 8px 12px;
+    border-radius: var(--radius-md);
+    font-size: .8125rem;
+    font-weight: 500;
+    background: var(--gray-800);
+    color: var(--gray-400);
+    border: 1px solid var(--glass-border);
+    transition: all var(--transition-fast);
+}
+
+.priority-option:hover {
+    border-color: var(--gray-500);
+}
+
+.priority-option.selected.priority-low {
+    background: rgba(34, 197, 94, .12);
+    color: var(--success-400);
+    border-color: rgba(34, 197, 94, .3);
+}
+
+.priority-option.selected.priority-medium {
+    background: rgba(245, 158, 11, .12);
+    color: var(--warning-400);
+    border-color: rgba(245, 158, 11, .3);
+}
+
+.priority-option.selected.priority-high {
+    background: rgba(249, 115, 22, .12);
+    color: #fb923c;
+    border-color: rgba(249, 115, 22, .3);
+}
+
+.priority-option.selected.priority-urgent {
+    background: rgba(239, 68, 68, .12);
+    color: var(--danger-400);
+    border-color: rgba(239, 68, 68, .3);
+}
+
+/* Actions */
+.cc-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid var(--glass-border);
+}
+
+@media (max-width: 640px) {
+    .cc-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cc-form {
+        padding: 20px;
+    }
+
+    .priority-selector {
+        flex-wrap: wrap;
+    }
+}

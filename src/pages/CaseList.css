@@ -1,0 +1,237 @@
+/* ---------- Case List Page ---------- */
+.case-list-page {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Toolbar */
+.cl-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.cl-toolbar-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex: 1;
+    flex-wrap: wrap;
+}
+
+.cl-toolbar-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.cl-search {
+    position: relative;
+    flex: 1;
+    max-width: 360px;
+}
+
+.cl-search-icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--gray-500);
+    pointer-events: none;
+}
+
+.cl-search-input {
+    width: 100%;
+    padding-left: 38px;
+}
+
+.cl-filters {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.filter-icon {
+    color: var(--gray-400);
+}
+
+.cl-select {
+    min-width: 140px;
+    font-size: .8125rem;
+    padding: 8px 36px 8px 12px;
+}
+
+.view-toggle {
+    display: flex;
+    gap: 2px;
+    background: var(--gray-800);
+    border-radius: var(--radius-md);
+    padding: 2px;
+}
+
+.view-toggle .active-view {
+    background: var(--primary-600);
+    color: white;
+}
+
+.cl-results {
+    font-size: .8125rem;
+    color: var(--gray-500);
+}
+
+/* Table specific */
+.case-id-link {
+    font-weight: 600;
+    color: var(--primary-400);
+    font-size: .8125rem;
+}
+
+.case-id-link:hover {
+    text-decoration: underline;
+}
+
+.case-title-link {
+    color: var(--gray-200);
+    font-size: .875rem;
+    transition: color var(--transition-fast);
+}
+
+.case-title-link:hover {
+    color: var(--primary-400);
+}
+
+.case-category {
+    font-size: .8125rem;
+    color: var(--gray-400);
+}
+
+.case-assignee {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: .8125rem;
+    color: var(--gray-300);
+}
+
+.case-date {
+    font-size: .8125rem;
+    color: var(--gray-400);
+    white-space: nowrap;
+}
+
+.case-meta-icons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: .75rem;
+    color: var(--gray-500);
+}
+
+.case-meta-icons span {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* Grid View */
+.case-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 16px;
+}
+
+.case-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.case-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+}
+
+.case-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.case-card-id {
+    font-size: .75rem;
+    font-weight: 600;
+    color: var(--gray-500);
+}
+
+.case-card-title {
+    font-size: .9375rem;
+    font-weight: 600;
+    color: var(--gray-100);
+    line-height: 1.4;
+}
+
+.case-card-cat {
+    font-size: .8125rem;
+    color: var(--gray-400);
+}
+
+.case-card-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.case-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 12px;
+    border-top: 1px solid var(--glass-border);
+}
+
+.case-card-date {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: .75rem;
+    color: var(--gray-500);
+}
+
+/* Empty State */
+.empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 80px 20px;
+    color: var(--gray-500);
+    text-align: center;
+}
+
+.empty-state h3 {
+    font-size: 1.125rem;
+    color: var(--gray-300);
+}
+
+.empty-state p {
+    font-size: .875rem;
+}
+
+@media (max-width: 768px) {
+    .cl-filters {
+        width: 100%;
+    }
+
+    .cl-search {
+        max-width: 100%;
+    }
+
+    .case-grid {
+        grid-template-columns: 1fr;
+    }
+}

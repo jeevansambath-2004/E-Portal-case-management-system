@@ -1,0 +1,97 @@
+/* ---------- Team Page ---------- */
+.team-page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.team-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 16px;
+}
+
+.team-stat {
+    text-align: center;
+    padding: 20px;
+}
+
+.team-stat-value {
+    display: block;
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: white;
+}
+
+.team-stat-label {
+    font-size: .8125rem;
+    color: var(--gray-400);
+}
+
+/* Team Grid */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.team-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    padding: 28px 24px;
+    text-align: center;
+}
+
+.team-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg), var(--shadow-glow);
+}
+
+.team-card-top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.team-role-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 12px;
+    border-radius: var(--radius-full);
+    font-size: .75rem;
+    font-weight: 600;
+}
+
+.team-name {
+    font-size: 1.0625rem;
+    font-weight: 600;
+    color: white;
+}
+
+.team-details {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.team-detail {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: .8125rem;
+    color: var(--gray-400);
+}
+
+.team-card-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+    padding-top: 16px;
+    border-top: 1px solid var(--glass-border);
+    width: 100%;
+    justify-content: center;
+}
